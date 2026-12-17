@@ -18,7 +18,7 @@ What the notebook does
 Steps	What happens
 2-3.1	Setup, loading the data, checks for missing values, duplicates and undocumented codes
 4-5	Rule-based fixes, then a stratified 80/20 train/test split
-6	EDA on the training set only (Figures 1 to 6)
+6	EDA on the training set only 
 8-9	New features and a pre-processing Pipeline (so nothing leaks between folds)
 10-11	Five models compared with stratified 5-fold cross-validation using F2, then class weights
 12-13	Tuning with RandomizedSearchCV and choosing a decision threshold from out-of-fold predictions
