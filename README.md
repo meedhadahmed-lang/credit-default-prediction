@@ -1,8 +1,6 @@
-# credit-default-prediction
+# CMP6202 Artificial Intelligence and Machine Learning, D2 coursework.
 Predicting credit card default with scikit-learn: EDA, model comparison, tuning and a fairness check on the UCI Default of Credit Card Clients dataset (CMP6202 coursework)
 Predicting Credit Card Default to Support Early Collections Action
-
-CMP6202 Artificial Intelligence and Machine Learning, D2 coursework.
 
 The aim is to predict which credit card customers will default on next month's payment, so a collections team can contact them early. It's a binary classification problem with only 22.1% defaulters.
 
